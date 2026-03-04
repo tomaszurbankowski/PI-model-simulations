@@ -1,0 +1,6 @@
+Total grid points: 3721 (61×61)
+Matched pairs (±5% MPtotal and ΔPI>0.4): 0
+Unique grid points involved: 0
+Fraction of sweep: 0.00%
+Check max residual (max over sweep): 2.609e-15 L/s
+Check max Paw inconsistency (max over sweep): 3.553e-15 cmH2O

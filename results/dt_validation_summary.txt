@@ -1,0 +1,5 @@
+dt validation subset size: 5×5 = 25 points
+Reference dt: 0.00025 s
+dt=0.000250 s (reference)
+dt=0.000500 s: max |ΔMP|/MP_ref = 0.0401%, max |ΔPI|/PI_ref = 0.0094%
+dt=0.001000 s: max |ΔMP|/MP_ref = 0.1204%, max |ΔPI|/PI_ref = 0.0283%
